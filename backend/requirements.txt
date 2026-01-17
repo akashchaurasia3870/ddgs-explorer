@@ -1,0 +1,7 @@
+Flask
+ddgs
+Flask-SQLAlchemy
+pymysql
+python-dotenv
+Flask-CORS
+requests
